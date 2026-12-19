@@ -1,0 +1,15 @@
+https://loremfile.dev/pdf/sample.pdf          
+https://loremfile.dev/pdf/a4-1page.pdf        
+https://loremfile.dev/pdf/a4-10pages.pdf      
+https://loremfile.dev/pdf/1mb.pdf             
+https://loremfile.dev/pdf/10mb.pdf            
+https://loremfile.dev/bin/sample.bin          
+https://loremfile.dev/bin/10mb.bin            
+https://loremfile.dev/bin/incrementing-1mb.bin 
+https://loremfile.dev/ogg/sample.ogg          
+https://loremfile.dev/ogg/vorbis-30s.ogg       
+https://loremfile.dev/html/basic.html         
+https://loremfile.dev/html/all-elements.html  
+https://loremfile.dev/mp4/720p-5s.mp4         
+https://loremfile.dev/edge/jpg-truncated-50pct.jpg   
+https://loremfile.dev/edge/zero-byte.csv           
